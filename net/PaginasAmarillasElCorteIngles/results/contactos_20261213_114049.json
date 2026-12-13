@@ -1,0 +1,92 @@
+[
+  {
+    "Empresa": "El Corte Ingl\u00E9s",
+    "TipoBusqueda": "contacto",
+    "Informacion": {
+      "telefono": "91 305 10 00",
+      "email": "atencion.cliente@corteingles.es",
+      "direccion": "Gran V\u00EDa, 28"
+    }
+  },
+  {
+    "Empresa": "El Corte Ingl\u00E9s Viajes",
+    "TipoBusqueda": "contacto",
+    "Informacion": {
+      "telefono": "902 400 200",
+      "email": "viajes@corteingles.es",
+      "direccion": "Gran V\u00EDa, 28"
+    }
+  },
+  {
+    "Empresa": "El Corte Ingl\u00E9s Tecnolog\u00EDa",
+    "TipoBusqueda": "contacto",
+    "Informacion": {
+      "telefono": "91 305 10 01",
+      "email": "tecnologia@corteingles.es",
+      "direccion": "Gran V\u00EDa, 28"
+    }
+  },
+  {
+    "Empresa": "El Corte Ingl\u00E9s Moda",
+    "TipoBusqueda": "contacto",
+    "Informacion": {
+      "telefono": "91 305 10 02",
+      "email": "moda@corteingles.es",
+      "direccion": "Gran V\u00EDa, 28"
+    }
+  },
+  {
+    "Empresa": "El Corte Ingl\u00E9s Hogar",
+    "TipoBusqueda": "contacto",
+    "Informacion": {
+      "telefono": "91 305 10 03",
+      "email": "hogar@corteingles.es",
+      "direccion": "Gran V\u00EDa, 28"
+    }
+  },
+  {
+    "Empresa": "El Corte Ingl\u00E9s Alimentaci\u00F3n",
+    "TipoBusqueda": "contacto",
+    "Informacion": {
+      "telefono": "91 305 10 04",
+      "email": "alimentacion@corteingles.es",
+      "direccion": "Gran V\u00EDa, 28"
+    }
+  },
+  {
+    "Empresa": "Cash \u0026 Carry",
+    "TipoBusqueda": "contacto",
+    "Informacion": {
+      "telefono": "900 123 456",
+      "email": "cash@corteingles.es",
+      "direccion": "Pol\u00EDgono Industrial La Serna"
+    }
+  },
+  {
+    "Empresa": "Compondo",
+    "TipoBusqueda": "contacto",
+    "Informacion": {
+      "telefono": "91 305 10 05",
+      "email": "compondo@corteingles.es",
+      "direccion": "Gran V\u00EDa, 28"
+    }
+  },
+  {
+    "Empresa": "M\u00E9dica go",
+    "TipoBusqueda": "contacto",
+    "Informacion": {
+      "telefono": "900 123 457",
+      "email": "medica@corteingles.es",
+      "direccion": "Gran V\u00EDa, 28"
+    }
+  },
+  {
+    "Empresa": "FloraQueen",
+    "TipoBusqueda": "contacto",
+    "Informacion": {
+      "telefono": "91 305 10 06",
+      "email": "flora@floraqueen.es",
+      "direccion": "Gran V\u00EDa, 28"
+    }
+  }
+]

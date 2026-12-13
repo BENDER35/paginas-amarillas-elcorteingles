@@ -1,0 +1,14 @@
+/home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/obj/Debug/net10.0/PaginasAmarillasElCorteIngles.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/obj/Debug/net10.0/PaginasAmarillasElCorteIngles.AssemblyInfoInputs.cache
+/home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/obj/Debug/net10.0/PaginasAmarillasElCorteIngles.AssemblyInfo.cs
+/home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/obj/Debug/net10.0/PaginasAmarillasElCorteIngles.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/bin/Debug/net10.0/PaginasAmarillasElCorteIngles
+/home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/bin/Debug/net10.0/PaginasAmarillasElCorteIngles.deps.json
+/home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/bin/Debug/net10.0/PaginasAmarillasElCorteIngles.runtimeconfig.json
+/home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/bin/Debug/net10.0/PaginasAmarillasElCorteIngles.dll
+/home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/bin/Debug/net10.0/PaginasAmarillasElCorteIngles.pdb
+/home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/obj/Debug/net10.0/PaginasAmarillasElCorteIngles.dll
+/home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/obj/Debug/net10.0/refint/PaginasAmarillasElCorteIngles.dll
+/home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/obj/Debug/net10.0/PaginasAmarillasElCorteIngles.pdb
+/home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/obj/Debug/net10.0/PaginasAmarillasElCorteIngles.genruntimeconfig.cache
+/home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/obj/Debug/net10.0/ref/PaginasAmarillasElCorteIngles.dll
