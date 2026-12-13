@@ -35,7 +35,18 @@ public static class Programa
         "Cash & Carry",
         "Compondo",
         "Médica go",
-        "FloraQueen"
+        "FloraQueen",
+        "Bullying.org",
+        "QueTuCompraImporta",
+        "El Corte Inglés Portal",
+        "El Corte Inglés Tarjetas",
+        "El Corte Inglés Seguros",
+        "El Corte Ingenio",
+        "Supercor",
+        "Supermercados Eciro",
+        "Corteingles.com",
+        "FloraQueen Ecuador",
+        "GoTrendy"
     };
 
     public static void Main(string[] args)

@@ -17,7 +17,18 @@ public class Main {
             "Cash & Carry",
             "Compondo",
             "Médica go",
-            "FloraQueen"
+            "FloraQueen",
+            "Bullying.org",
+            "QueTuCompraImporta",
+            "El Corte Inglés Portal",
+            "El Corte Inglés Tarjetas",
+            "El Corte Inglés Seguros",
+            "El Corte Ingenio",
+            "Supercor",
+            "Supermercados Eciro",
+            "Corteingles.com",
+            "FloraQueen Ecuador",
+            "GoTrendy"
     );
 
     // Directorio de datos
@@ -217,7 +228,18 @@ public class Main {
                     "referencia", "Dr. José Martínez - Director Médica go - Tel: 91 305 12 42"
                 ));
                 break;
-            case "FloraQueen":
+            case "FloraQueen",
+            "Bullying.org",
+            "QueTuCompraImporta",
+            "El Corte Inglés Portal",
+            "El Corte Inglés Tarjetas",
+            "El Corte Inglés Seguros",
+            "El Corte Ingenio",
+            "Supercor",
+            "Supermercados Eciro",
+            "Corteingles.com",
+            "FloraQueen Ecuador",
+            "GoTrendy":
                 datos = new HashMap<>(Map.of(
                     "contacto", "Tel: 91 305 10 06 | Email: flora@floraqueen.es | Dir: Gran Vía, 28",
                     "referencia", "Elena García - Directora FloraQueen - Tel: 91 305 12 43"

@@ -1,0 +1,191 @@
+[
+  {
+    "Empresa": "El Corte Ingl\u00E9s",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "nombre": "Juan Garc\u00EDa",
+      "cargo": "Director de Relaciones Corporativas",
+      "telefono": "91 305 12 34"
+    }
+  },
+  {
+    "Empresa": "El Corte Ingl\u00E9s Viajes",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "nombre": "Mar\u00EDa L\u00F3pez",
+      "cargo": "Jefa de Ventas de Viajes",
+      "telefono": "91 305 12 35"
+    }
+  },
+  {
+    "Empresa": "El Corte Ingl\u00E9s Tecnolog\u00EDa",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "nombre": "Pedro Mart\u00EDnez",
+      "cargo": "Director de Tecnolog\u00EDa",
+      "telefono": "91 305 12 36"
+    }
+  },
+  {
+    "Empresa": "El Corte Ingl\u00E9s Moda",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "nombre": "Laura G\u00F3mez",
+      "cargo": "Directora de Moda",
+      "telefono": "91 305 12 37"
+    }
+  },
+  {
+    "Empresa": "El Corte Ingl\u00E9s Hogar",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "nombre": "Carlos Rodr\u00EDguez",
+      "cargo": "Director de Hogar",
+      "telefono": "91 305 12 38"
+    }
+  },
+  {
+    "Empresa": "El Corte Ingl\u00E9s Alimentaci\u00F3n",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "nombre": "Sara Fern\u00E1ndez",
+      "cargo": "Directora de Alimentaci\u00F3n",
+      "telefono": "91 305 12 39"
+    }
+  },
+  {
+    "Empresa": "Cash \u0026 Carry",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "nombre": "Antonio Mart\u00EDn",
+      "cargo": "Gerente Cash \u0026 Carry",
+      "telefono": "91 305 12 40"
+    }
+  },
+  {
+    "Empresa": "Compondo",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "nombre": "Beatriz D\u00EDaz",
+      "cargo": "Directora Compondo",
+      "telefono": "91 305 12 41"
+    }
+  },
+  {
+    "Empresa": "M\u00E9dica go",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "nombre": "Dr. Jos\u00E9 Mart\u00EDnez",
+      "cargo": "Director M\u00E9dica go",
+      "telefono": "91 305 12 42"
+    }
+  },
+  {
+    "Empresa": "FloraQueen",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "nombre": "Elena Garc\u00EDa",
+      "cargo": "Directora FloraQueen",
+      "telefono": "91 305 12 43"
+    }
+  },
+  {
+    "Empresa": "Bullying.org",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "telefono": "No disponible",
+      "email": "No disponible",
+      "direccion": "No disponible"
+    }
+  },
+  {
+    "Empresa": "QueTuCompraImporta",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "telefono": "No disponible",
+      "email": "No disponible",
+      "direccion": "No disponible"
+    }
+  },
+  {
+    "Empresa": "El Corte Ingl\u00E9s Portal",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "telefono": "No disponible",
+      "email": "No disponible",
+      "direccion": "No disponible"
+    }
+  },
+  {
+    "Empresa": "El Corte Ingl\u00E9s Tarjetas",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "telefono": "No disponible",
+      "email": "No disponible",
+      "direccion": "No disponible"
+    }
+  },
+  {
+    "Empresa": "El Corte Ingl\u00E9s Seguros",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "telefono": "No disponible",
+      "email": "No disponible",
+      "direccion": "No disponible"
+    }
+  },
+  {
+    "Empresa": "El Corte Ingenio",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "telefono": "No disponible",
+      "email": "No disponible",
+      "direccion": "No disponible"
+    }
+  },
+  {
+    "Empresa": "Supercor",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "telefono": "No disponible",
+      "email": "No disponible",
+      "direccion": "No disponible"
+    }
+  },
+  {
+    "Empresa": "Supermercados Eciro",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "telefono": "No disponible",
+      "email": "No disponible",
+      "direccion": "No disponible"
+    }
+  },
+  {
+    "Empresa": "Corteingles.com",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "telefono": "No disponible",
+      "email": "No disponible",
+      "direccion": "No disponible"
+    }
+  },
+  {
+    "Empresa": "FloraQueen Ecuador",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "telefono": "No disponible",
+      "email": "No disponible",
+      "direccion": "No disponible"
+    }
+  },
+  {
+    "Empresa": "GoTrendy",
+    "TipoBusqueda": "referencia",
+    "Informacion": {
+      "telefono": "No disponible",
+      "email": "No disponible",
+      "direccion": "No disponible"
+    }
+  }
+]

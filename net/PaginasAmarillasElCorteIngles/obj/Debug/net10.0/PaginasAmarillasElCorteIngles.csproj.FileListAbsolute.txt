@@ -12,3 +12,4 @@
 /home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/obj/Debug/net10.0/PaginasAmarillasElCorteIngles.pdb
 /home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/obj/Debug/net10.0/PaginasAmarillasElCorteIngles.genruntimeconfig.cache
 /home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/obj/Debug/net10.0/ref/PaginasAmarillasElCorteIngles.dll
+/home/bender/Descargas/paginas_amarillas_elcorteingles/net/PaginasAmarillasElCorteIngles/obj/Debug/net10.0/PaginasAmarillasElCorteIngles.sourcelink.json
